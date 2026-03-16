@@ -2,7 +2,7 @@ public class helloworld {
 
     public static void main(String[] args) {
 
-        System.out.println("Date: 26 January");
+        System.out.println("Date: 26 January Republic day");
         System.out.println("Event: Republic Day of India");
         System.out.println("Year Started: 1950");
         System.out.println("Importance: On this day the Constitution of India came into effect.");
